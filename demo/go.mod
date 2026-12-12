@@ -1,10 +1,8 @@
 module demo
 
-go 1.23.4
+go 1.25
 
-replace (
-	github.com/cysic-tech/gosdk => ../
-)
+replace github.com/cysic-tech/gosdk => ../
 
 require (
 	cosmossdk.io/math v1.0.0-rc.0
@@ -91,7 +89,7 @@ require (
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
 	github.com/keybase/go-keychain v0.0.0-20190712205309-48d3d31d256d // indirect
-	github.com/klauspost/compress v1.16.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/libp2p/go-buffer-pool v0.1.0 // indirect
 	github.com/magiconair/properties v1.8.7 // indirect
 	github.com/manifoldco/promptui v0.9.0 // indirect
